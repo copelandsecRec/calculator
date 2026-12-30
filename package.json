@@ -1,0 +1,20 @@
+{
+  "name": "calculator",
+  "version": "1.0.0",
+  "description": "The final project that concludes the foundations section to 'The Odin Project'.",
+  "main": "script.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/copelandsecRec/calculator.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/copelandsecRec/calculator/issues"
+  },
+  "homepage": "https://github.com/copelandsecRec/calculator#readme"
+}
