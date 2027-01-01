@@ -11,14 +11,26 @@ describe("Addition", ()=>{
     test("Returns zero when adding zeros",()=>{
         expect(operations.Additon(0,0)).toBe(0);
     });
-    test("",()=>{
-        expect().toBe();
+    test("The sum grows when adding a positive to a negative",()=>{
+        expect(operations.Additon(-2,4)).toBe(2);
     });
-    test("",()=>{
-        expect().toBe();
+    test("The sum shrinks when adding two negatives",()=>{
+        expect(operations.Additon(-1,-1)).toBe(-2);
     });
-    test("",()=>{
-        expect().toBe();
-    });
+});
 
-})
+
+describe("Subtraction",()=>{
+    test.skip("some description",()=>{
+        expect().toBe();
+    });
+    test.skip("some description",()=>{
+        expect().toBe();
+    });
+    test.skip("some description",()=>{
+        expect().toBe();
+    });
+    test.skip("some description",()=>{
+        expect().toBe();
+    });
+});
