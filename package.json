@@ -4,7 +4,7 @@
   "description": "The final project that concludes the foundations section to 'The Odin Project'.",
   "main": "script.js",
   "scripts": {
-    "test": "jest"
+    "test": "node ./node_modules/jest/bin/jest.js"
   },
   "repository": {
     "type": "git",
@@ -16,5 +16,8 @@
   "bugs": {
     "url": "https://github.com/copelandsecRec/calculator/issues"
   },
-  "homepage": "https://github.com/copelandsecRec/calculator#readme"
+  "homepage": "https://github.com/copelandsecRec/calculator#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
 }
