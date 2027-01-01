@@ -21,16 +21,23 @@ describe("Addition", ()=>{
 
 
 describe("Subtraction",()=>{
-    test.skip("some description",()=>{
-        expect().toBe();
+    test("Subtracts a positive constant from another",()=>{
+        expect(operations["Subtraction"](5,4)).toBe(1);
     });
-    test.skip("some description",()=>{
-        expect().toBe();
+    test("Flips the operator to positive when operand two is negative",()=>{
+        expect(operations["Subtraction"](2,-2)).toBe(4);
     });
-    test.skip("some description",()=>{
-        expect().toBe();
+    test("Subtracts values from zero",()=>{
+        expect(operations["Subtraction"](0,10)).toBe(-10);
     });
-    test.skip("some description",()=>{
-        expect().toBe();
+    test("Shrinks more when subtracting a postive int from a negative",()=>{
+        expect(operations["Subtraction"](-10,10)).toBe(-20);
     });
 });
+
+describe("Multiplication",()=>{
+    test((""),()=>{
+        expect().toBe();
+    })
+
+})
